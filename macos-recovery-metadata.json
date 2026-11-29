@@ -1,0 +1,32 @@
+{
+  "dmgSha256": "1ae47c70fc429bb933e23c4357529f8aa45637ca861eb2239e9f6dd271fd75be",
+  "dmgSize": 58224801,
+  "zipName": "wared-sales-agent.app-7.1.19-29-macos.zip",
+  "pkgName": "wared-sales-agent.app-7.1.19-29-macos.pkg",
+  "releaseName": "wared-sales-agent.app-7.1.19-29-macos-release.json",
+  "descriptor": {
+    "schemaVersion": 3,
+    "packageId": "io.wared.app",
+    "appName": "Wared Sales Agent.app",
+    "version": "7.1.19",
+    "buildNumber": 29,
+    "platform": "macos",
+    "channel": "stable",
+    "artifact": {
+      "kind": "zip",
+      "url": "https://github.com/masteryitbot/new-wared/releases/download/v7.1.19/wared-sales-agent.app-7.1.19-29-macos.zip",
+      "sha256": "7558707686b3af29d248c6d0bb942145131e8160ec9e57fd16e7743784ee6e48",
+      "length": 57453374
+    },
+    "install": {
+      "strategy": "wholeBundleReplace"
+    },
+    "minimumUpdaterVersion": "2.0.0",
+    "generatedAt": "2026-11-29T17:15:42.584919Z"
+  },
+  "signedCode": {
+    "Contents/MacOS/Wared Sales Agent": "02bf45e786f3533ca52889afe2f69d36fe2534185ab394513ef1fb4c686aacb5",
+    "Contents/Frameworks/App.framework/Versions/A/App": "78ed22592dcc4fa9618eae16be211b127ebabe2512758ccf9da6300db82b3290",
+    "Contents/Frameworks/FlutterMacOS.framework/Versions/A/FlutterMacOS": "46d6927c6ef77051635d0518148d8833166a0ccbbc43f5b127a9d1d5db8d1ff2"
+  }
+}
